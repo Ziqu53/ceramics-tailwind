@@ -1,0 +1,7 @@
+﻿375px: cards=4, columns=1, rows=4, cardWidth=315.0px, collection button=315.0px / parent 315.0px, scrollWidth=375
+768px: cards=4, columns=2, rows=2, cardWidth=336.0px, collection button=289.4px / parent 688.0px, scrollWidth=768
+1280px: cards=4, columns=4, rows=1, cardWidth=273.0px, collection button=337.4px / parent 1140.0px, scrollWidth=1280
+  computed styles: {"h1Size":"50px","cardBg":"rgb(255, 255, 255)","cardRadius":"28px","title":"тарелка глубокая","titleSize":"22px","titleWeight":"700","desc":"тарелка диаметром 30 см с высокими бортиками","descSize":"14px","descColor":"rgb(113, 108, 119)","buttonBg":"rgb(16, 39, 88)","buttonRadius":"3.35544e+07px","buttonTransition":"color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to","descSizeEqual":"14px"}
+  hover background: rgb(16, 39, 88) → rgb(27, 61, 134)
+OK browser errors: 0
+ALL_PRODUCT_CARD_TESTS_PASSED
